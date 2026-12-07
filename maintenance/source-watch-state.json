@@ -1,21 +1,21 @@
 {
   "amazon-sp-api-models": {
-    "at": "2026-08-26T20:03:32Z",
-    "checked_at": "2026-09-18T08:07:57+00:00",
-    "revision": "3659f96867bfc669aca7a524c2f95744ff0e4478",
-    "url": "https://github.com/amzn/selling-partner-api-models/commit/3659f96867bfc669aca7a524c2f95744ff0e4478"
+    "at": "2026-12-03T01:56:27Z",
+    "checked_at": "2026-12-07T12:40:32+00:00",
+    "revision": "d2f82d9afd02b18f3ba8ac9c4773b06a3475eb01",
+    "url": "https://github.com/amzn/selling-partner-api-models/commit/d2f82d9afd02b18f3ba8ac9c4773b06a3475eb01"
   },
   "mcp-python-sdk": {
     "at": "2026-09-05T02:52:13Z",
-    "checked_at": "2026-09-18T08:07:59+00:00",
+    "checked_at": "2026-12-07T12:40:33+00:00",
     "revision": "8c2fa6eabacde869d75568e33b9d466b58c2f512",
     "tag": "v1.30.0",
     "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.0"
   },
   "openai-python": {
-    "at": "2026-09-18T06:00:35Z",
-    "checked_at": "2026-09-18T08:07:57+00:00",
-    "revision": "1ccaf07fb9a4d1a2be9d97c77604ce75214a9940",
-    "url": "https://github.com/openai/openai-python/commit/1ccaf07fb9a4d1a2be9d97c77604ce75214a9940"
+    "at": "2026-12-07T10:33:28Z",
+    "checked_at": "2026-12-07T12:40:33+00:00",
+    "revision": "a165b8a01790d49df2e05dbca87c46b7ac5195f6",
+    "url": "https://github.com/openai/openai-python/commit/a165b8a01790d49df2e05dbca87c46b7ac5195f6"
   }
 }
